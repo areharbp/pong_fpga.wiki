@@ -21,4 +21,4 @@ The module vga_time_generator, ps2_keyboard and the inputs section of module pon
 ![](https://github.com/areharbp/pong_fpga/blob/master/IMG_6097.JPG?raw=true)
 ![](https://github.com/areharbp/pong_fpga/blob/master/IMG_6098.JPG?raw=true)
 
-`https://drive.google.com/open?id=1rMQje90BbMW_cf_Ye1IEvuvHbYrkoYHv`
+[Video](https://drive.google.com/open?id=1rMQje90BbMW_cf_Ye1IEvuvHbYrkoYHv)
