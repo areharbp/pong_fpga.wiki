@@ -16,7 +16,7 @@ Citations
 The module vga_time_generator, ps2_keyboard and the inputs section of module pong2 were obtained from Altera’s product cd. All other code was created ourselves.
 Images
 
-![](https://drive.google.com/open?id=0BwVwAQIGn_41Z3FucTZQZWRyZnZ1MW85TDB2aXBEazhWaUdB)
+![test](https://drive.google.com/open?id=0BwVwAQIGn_41Z3FucTZQZWRyZnZ1MW85TDB2aXBEazhWaUdB)
 ![](https://drive.google.com/open?id=0BwVwAQIGn_41SUYwdHdoQkJNMmpRWUYxYXkxU0xpU1hlcFBv)
 ![](https://drive.google.com/open?id=0BwVwAQIGn_41R2pfbkxfZHRIMGd2T29LZ09FbWwxbjJTbXlr)
 ![](https://drive.google.com/open?id=0BwVwAQIGn_41NVpKN09IT2I4ZnRkQ3Fudm1PUWFUbUFUOFhF)
