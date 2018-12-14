@@ -14,3 +14,4 @@ The project module calls the module gridcolor, which first sets up the data and 
 Included is a description of the project, included features, as well as a rudimentary description of how it functions.
 # Citations
 The module vga_time_generator, ps2_keyboard and the inputs section of module pong2 were obtained from Altera’s product cd. All other code was created ourselves.
+![](https://github.com/areharbp/pong_fpga/blob/master/IMG_6094.JPG?raw=true)
