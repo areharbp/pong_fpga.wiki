@@ -1,5 +1,5 @@
 # Objective
-For this project, we decided to create a replica of the old Atari game Pong on an Altera DE2-115 FPGA. In order to do this, we needed to figure out how to display the game using a VGA port on a monitor, retrieve input from a PS/2 keyboard, as well as internally keep track of collisions.
+For this project, we decided to create a replica of the old Atari game Pong on an Altera DE2-115 FPGA. In order to do this, we needed to figure out how to display the game using a VGA port on a monitor, retrieve input from a PS/2 keyboard, use a finite state machine, as well as internally keep track of collisions.
 # Features
 - Two-player pong
 - Output to a VGA monitor
@@ -9,8 +9,8 @@ For this project, we decided to create a replica of the old Atari game Pong on a
 - The game will stop when one player reaches 7 points, and color the boundaries and ball the color of the winning player
 - Players are color coded
 # How it works
-The project module calls the module gridcolor, which first sets up the data and clock cycles for the VGA port. It then reads data from the PS/2 port, and using that information, moves the two paddles accordingly. The next module, space, creates the starry background seen in the display of the game. Next, the program uses the module ball_location to track the location of the ball, handle collisions, and detect if there has been a goal.
-There is a state machine that handles the stages of the game. It starts by randomly determining the direction of the ball, and enters either of the two states that represent the advantage of one of the players. Next, it moves into the main phase of the game, where the ball and paddles move. A goal is represented by a state for both players, and lastly, when one player reaches 7 points, there is a win state for both players.
+The project module calls the module gridcolor, which first sets up the data and clock cycles for the VGA port. It then reads data from the PS/2 port, and using that information, moves the two paddles accordingly. The next module, space, creates the starry background seen in the display of the game. This is done using the same mechanics as the ball itself, but at a much higher speed and disregarding any collisions. Next, the program uses the module ball_location to track the location of the ball, handle collisions, and detect if there has been a goal.
+There is a state machine that handles the stages of the game. It starts by randomly determining the direction of the ball, and enters either of the two states that represent the advantage of one of the players. The advantage being that the ball will go towards the player that was scored on last turn. Next, it moves into the main phase of the game, where the ball and paddles move. A goal is represented by a state for both players, and lastly, when one player reaches 7 points, there is a win state for both players.
 # Conclusion
 Included is a description of the project, included features, as well as a rudimentary description of how it functions.
 # Citations
